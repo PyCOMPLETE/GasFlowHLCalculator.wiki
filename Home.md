@@ -19,3 +19,8 @@ cd /afs/cern.ch/work/e/ecldcode/heat_load_workspace
 ```
 source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
 ```
+
+- Install dependencies
+```
+ pip install numpy scipy h5py matplotlib ipython
+```
