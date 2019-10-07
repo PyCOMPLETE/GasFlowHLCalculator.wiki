@@ -1,6 +1,4 @@
-N.B. In the scripts below, you will need to adjust the paths to your workspace folder
-
-# Download and recalculate data:
+**N.B. In the scripts below, you will need to adjust the paths to your workspace folder**
 
 - Go to the tool folder
 ```
