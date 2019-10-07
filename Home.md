@@ -41,4 +41,5 @@ cd /afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools
 - Make a setup_environment.sh file with the following content (to be called before start working):
 ```
 source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
-export PYTHONPATH=$PYTHONPATH: /afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools/```
+export PYTHONPATH=$PYTHONPATH: /afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools/
+```
