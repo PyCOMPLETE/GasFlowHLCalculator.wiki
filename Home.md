@@ -12,6 +12,7 @@ cd /afs/cern.ch/work/e/ecldcode/heat_load_workspace
 ```
  wget https://repo.anaconda.com/miniconda/Miniconda2-latest-Linux-x86_64.sh
  bash Miniconda2-latest-Linux-x86_64.sh
- Install in /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2
 ```
+ Install in /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2. It is not necessary to make this python installation, your default. You can answer NO when asked.
 
+- Activate environment
