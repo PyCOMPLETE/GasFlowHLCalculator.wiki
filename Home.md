@@ -38,8 +38,9 @@ cd /afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools
   git clone https://github.com/PyCOMPLETE/LHCCryoHeatLoadCalibration
 ```
 
-- Make a setup_environment.sh file with the following content (to be called before start working):
+- Make a setup_environment.sh file with the following content (to quickly setup the environment at the beginning of each session):
 ```
 source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
 export PYTHONPATH=/afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools/
 ```
+
