@@ -20,7 +20,7 @@ source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
 
 - Install dependencies
 ```
- pip install numpy scipy h5py matplotlib ipython
+ pip install numpy scipy h5py matplotlib ipython pandas
 ```
 
 - Make a tools folder
