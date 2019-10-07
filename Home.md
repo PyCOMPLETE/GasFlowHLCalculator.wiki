@@ -24,3 +24,16 @@ source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
 ```
  pip install numpy scipy h5py matplotlib ipython
 ```
+
+- Make a tools folder
+```
+mkdir /afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools
+cd /afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools
+```
+
+- Download heat load tools:
+```
+  git clone https://github.com/PyCOMPLETE/GasFlowHLCalculator
+  git clone https://github.com/PyCOMPLETE/LHCMeasurementTools
+  git clone https://github.com/PyCOMPLETE/LHCCryoHeatLoadCalibration
+```
