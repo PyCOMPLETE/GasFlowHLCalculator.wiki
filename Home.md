@@ -44,9 +44,10 @@ source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
 export PYTHONPATH=/afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools/
 ```
 
-- Create a heat load data storage folder
+- Create a heat load data storage folders
 ```
  mkdir /afs/cern.ch/work/e/ecldcode/heat_load_workspace/heat_load_storage
+ mkdir /afs/cern.ch/work/e/ecldcode/heat_load_workspace/heat_load_storage/cryo_heat_load_data
 ```
 
 - Change the path in the data download script (edit 000_get_data_for_hl_recalc.py):
