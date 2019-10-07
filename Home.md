@@ -44,3 +44,8 @@ source /afs/cern.ch/work/e/ecldcode/heat_load_workspace/miniconda2/bin/activate
 export PYTHONPATH=/afs/cern.ch/work/e/ecldcode/heat_load_workspace/tools/
 ```
 
+- Create a heat load data storage folder
+```
+ mkdir /afs/cern.ch/work/e/ecldcode/heat_load_workspace/heat_load_storage
+```
+
